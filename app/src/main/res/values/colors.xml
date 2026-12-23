@@ -1,0 +1,8 @@
+<resources>
+    <color name="mira_background">#100B1C</color>
+    <color name="mira_surface">#1B142A</color>
+    <color name="mira_accent">#B78CFF</color>
+    <color name="mira_pink">#FF85C8</color>
+    <color name="mira_cyan">#8FE8F5</color>
+    <color name="mira_white">#FFF9FF</color>
+</resources>

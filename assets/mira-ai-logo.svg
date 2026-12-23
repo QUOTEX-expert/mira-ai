@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">MIRA AI — Your World. Your Companion.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#211536"/>
+      <stop offset="1" stop-color="#100b1c"/>
+    </linearGradient>
+    <linearGradient id="mira" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9bd5"/>
+      <stop offset=".48" stop-color="#bd8cff"/>
+      <stop offset="1" stop-color="#83e9f5"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#bd8cff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#bd8cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="248" r="190" fill="url(#glow)"/>
+  <path d="M111 354 163 145q5-19 22-4l71 91 71-91q17-15 22 4l52 209h-58l-29-125-42 57q-16 20-32 0l-42-57-29 125z" fill="url(#mira)"/>
+  <path d="M239 385q17-24 34 0-17 28-34 0" fill="#ff9bd5"/>
+  <circle cx="145" cy="115" r="9" fill="#83e9f5"/>
+  <circle cx="370" cy="105" r="7" fill="#ff9bd5"/>
+  <circle cx="394" cy="165" r="4" fill="#bd8cff"/>
+</svg>

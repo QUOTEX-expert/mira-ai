@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.Mira" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">@color/mira_accent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/mira_background</item>
+        <item name="android:navigationBarColor">@color/mira_background</item>
+        <item name="android:windowBackground">@color/mira_background</item>
+    </style>
+</resources>
