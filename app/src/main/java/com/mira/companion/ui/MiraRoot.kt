@@ -842,9 +842,9 @@ private fun EntryDialog(
     title: String,
     bodyLabel: String,
     onDismiss: () -> Unit,
-    onSave: (String, String) -> Unit,
     initialTitle: String = "",
     initialBody: String = "",
+    onSave: (String, String) -> Unit,
 ) {
     var name by rememberSaveable(title, initialTitle) { mutableStateOf(initialTitle) }
     var body by rememberSaveable(title, initialBody) { mutableStateOf(initialBody) }
